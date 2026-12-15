@@ -1,0 +1,18 @@
+# Northgate Homes
+
+> Northgate Homes is a fictional real-estate agency used as an example. Replace every line with the real business. Keep it short, factual and up to date.
+
+Northgate Homes helps families buy, sell and rent homes in Abidjan (Cocody, Plateau, Marcory). Agents speak French and English. Office open Monday to Friday, 9:00-17:00.
+
+## Services
+- [Buy a home](https://example.com/buy): guided search, viewings and negotiation
+- [Sell your home](https://example.com/sell): free valuation, listing and buyer screening
+- [Rentals](https://example.com/rent): furnished and unfurnished apartments
+
+## Key facts
+- [Prices and fees](https://example.com/fees): commission and typical price ranges by area
+- [Areas we cover](https://example.com/areas): neighbourhood guides
+- [FAQ](https://example.com/faq): answers to the most common buyer and seller questions
+
+## Contact
+- [Book a call](https://example.com/contact): phone, WhatsApp and office address
